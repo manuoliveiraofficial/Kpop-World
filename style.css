@@ -1,0 +1,301 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+@font-face {
+    font-family: Railey;
+    src: url(assets/Railey.ttf);
+}
+
+@font-face {
+    font-family: dogicapixel;
+    src: url(assets/dogicapixel.ttf);
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  /* Fundo quadriculado */
+  background-color: #e7d5f1; /* Cor de fundo base */
+  background-image: 
+    linear-gradient(45deg, #e9ecef 25%, transparent 25%), 
+    linear-gradient(135deg, #e9ecef 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #e9ecef 75%),
+    linear-gradient(135deg, transparent 75%, #e9ecef 75%);
+  background-size: 40px 40px; /* Tamanho dos quadrados */
+   padding-bottom: 90px;
+}
+
+/*Remove a barra de rolagem*/
+body::-webkit-scrollbar { display: none; }
+
+.header, .footer {
+  display: flex;
+  padding: 1rem 2rem;
+  background: linear-gradient(145deg, #e6e6e6, #ffffff);
+  box-shadow: 5px 5px 10px #d9d9d9, -5px -5px 10px #ffffff;
+  color: #555;
+}
+
+.decoracao{
+  margin-right: 50px;
+}
+.header {
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: calc(100% - 4rem); /* Ajusta a largura para considerar o padding */
+}
+
+.etiqueta h1 {
+  font-size: 1.5rem;
+  font-family: dogicapixel;
+  color: #f6f4f7; 
+  text-shadow: 1px 1px 2px #ffffff;
+}
+
+main{
+  margin-top: 50px;
+}
+main h1{
+  font-family: Railey;
+  font-size: 4em;
+  text-shadow: 2px 2px 2px black;
+  color: #ca6fff;
+}
+
+main h2{
+  font-family: dogicapixel;
+  font-size: 1em;
+  text-shadow: 2px 2px 2px black;
+  color:  #ff6ff8;
+}
+.decoracao {
+  display: flex;
+}
+
+section {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+    #titulo {
+        margin: 1rem 0.5rem;
+        padding-left: 50px;
+        padding-bottom: 50px;
+    }
+}
+
+#avatar{
+  width: 20%;
+  height: 200px;
+  background-color: #ca6fff;
+  border-radius: 10px;
+  border: 1px solid black; 
+  display: flex;
+  justify-content: center;
+    margin: 1rem;
+  transition: transform 0.3s ease-in-out; /* Adiciona transição suave para a animação */
+}
+
+/* Animação ao passar o cursor no avatar */
+#avatar:hover {
+  transform: scale(1.05); /* Aumenta levemente o tamanho */
+}
+
+#avatar h3{
+  font-family: dogicapixel;
+  font-size: 1rem;
+  }
+
+
+.bolinha {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #ca6fff;
+  margin-left: 25px;
+  box-shadow: inset 2px 2px 5px #3b204b, inset -2px -2px 5px #eedcfd;
+}
+
+.etiqueta {
+  display: flex;
+  justify-content: center;
+  width: 80%;
+  height: 50px;
+  border-radius: 50px;
+  background: #ca6fff;
+  margin-left: 10px;
+  box-shadow: inset 2px 2px 5px #3b204b, inset -2px -2px 5px #eedcfd;
+}
+.etiquetaInfo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40%;
+  height: 50px;
+  border-radius: 10px;
+  background: #ff6ff8;
+  font-family: dogicapixel;
+  color: rgb(112, 29, 167);
+  margin-left: 50px;
+  box-shadow: inset 2px 2px 5px #3b204b, inset -2px -2px 5px #eedcfd;
+}
+
+.footer {
+  justify-content: center;
+  position: fixed;
+  bottom: 0; 
+  width: calc(100% - 4rem); /* Ajusta a largura para considerar o padding */
+}
+
+main {
+  padding: 2rem;
+}
+
+.busca-container {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+#busca {
+  width: 50%;
+  padding: 12px 20px;
+  border-radius: 25px;
+  border: none;
+  background: #e0e0e0;
+  box-shadow: inset 5px 5px 10px #bebebe, inset -5px -5px 10px #ffffff;
+  font-size: 1rem;
+}
+
+#busca:focus {
+  outline: none;
+  box-shadow: inset 3px 3px 7px #bebebe, inset -3px -3px 7px #ffffff;
+}
+
+/* Estilo para o botão de busca */
+#botao-busca {
+    padding: 12px 20px;
+    margin-left: 10px;
+    border-radius: 25px;
+    border: none;
+    background: #ca6fff;
+    color: white;
+    font-family: dogicapixel;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 3px 3px 6px #bebebe, -3px -3px 6px #ffffff;
+}
+
+#resultado-ia {
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  border-radius: 15px;
+  background: #e0e0e0;
+  box-shadow: 5px 5px 10px #bebebe, -5px -5px 10px #ffffff;
+  text-align: left;
+}
+
+#cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+  justify-items: center; /* Centraliza os cards no grid */
+}
+
+.cardPrincipal {
+  background: #e0e0e0;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 5px 5px 10px #bebebe, -5px -5px 10px #ffffff;
+  transition: transform 0.3s ease;
+  padding: 15px;
+}
+
+.cardPrincipal:hover {
+  transform: scale(1.05); /* Aumenta levemente o tamanho */
+}
+
+.cardPrincipal img {
+  width: 100%;
+  aspect-ratio: 1 / 1; /* Garante que a imagem seja sempre quadrada */
+  object-fit: cover;
+  border: 2px solid #4d0170
+}
+
+.cardPrincipal h2 {
+  margin: 1rem 0 0.5rem;
+  color: #4d0170;
+  font-family: dogicapixel;
+  font-size: 1.5em;
+  padding: 5px;
+}
+
+.cardPrincipal p {
+  margin: 0 0 1rem;
+  color: #666;
+}
+
+/* Estilo para o botão do Instagram */
+.instagram-btn {
+  display: block; /* Faz o link ocupar a largura disponível */
+  text-align: center;
+  padding: 15px;
+  margin-top: 1rem; /* Espaçamento acima do botão */
+  border-radius: 5px; 
+  background: #ca6fff;
+  color: white;
+  font-family: dogicapixel;
+  font-weight: 600;
+  box-shadow: 5px 5px 10px #bebebe, -5px -5px 10px #ffffff;
+  transition: transform 0.3s ease;
+}
+
+.redeSocialImg {
+  width: 50px;
+}
+
+.instagram-btn:hover {
+    transform: scale(1.05); /* Aumenta levemente o tamanho */
+}
+.instagram-btn a{
+  text-decoration: none; /* Remove o sublinhado do link */
+  font-size: 0.8em;
+  color: white;
+}
+
+/* Media query para telas grandes para exibir 5 cards */
+@media (min-width: 1200px) {
+  #cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+/* Media Queries para Responsividade */
+@media (max-width: 768px) {
+  .header, .footer {
+    padding: 1rem;
+    width: calc(100% - 2rem);
+  }
+
+  main {
+    padding: 1rem;
+    margin-top: 80px; /* Ajuste para o header fixo */
+  }
+
+  #busca {
+    width: 70%;
+  }
+
+  .decoracao {
+    display: none; /* Oculta a decoração em telas menores */
+  }
+
+  #titulo {
+    padding-left: 0;
+  }
+}

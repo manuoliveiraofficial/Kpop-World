@@ -1,0 +1,263 @@
+[
+  {
+    "nome": "NewJeans",
+    "empresa": "ADOR / HYBE",
+    "debut": 2022,
+    "integrantes": ["Minji", "Hanni", "Danielle", "Haerin", "Hyein"],
+    "fandom": "Bunnies",
+    "foto": "https://i.pinimg.com/736x/49/04/ae/4904ae9bc87522dc92426a8bf975147a.jpg",
+    "curiosidade": "O grupo é conhecido pelo visual minimalista anos 2000.",
+    "instagram": "#"
+  },
+  {
+    "nome": "Stray Kids",
+    "empresa": "JYP",
+    "debut": 2018,
+    "integrantes": ["Bang Chan", "Lee Know", "Changbin", "Hyunjin", "Han", "Felix", "Seungmin", "I.N"],
+    "fandom": "Stay",
+    "foto": "https://i.pinimg.com/originals/71/b2/07/71b207fe6059b9523852297aeb00b4b6.jpg",
+    "curiosidade": "Produzem as próprias músicas pelo trio 3RACHA.",
+    "instagram": "#"
+  },
+  {
+    "nome": "LE SSERAFIM",
+    "empresa": "HYBE / Source Music",
+    "debut": 2022,
+    "integrantes": ["Sakura", "Chaewon", "Yunjin", "Kazuha", "Eunchae"],
+    "fandom": "Fearnot",
+    "foto": "https://i.pinimg.com/736x/03/9a/68/039a685c96013f06984175f109db5290.jpg",
+    "curiosidade": "O nome vem de ‘I’m Fearless’ rearranjado.",
+    "instagram": "#"
+  },
+
+  {
+    "nome": "BTS",
+    "empresa": "HYBE / BIGHIT",
+    "debut": 2013,
+    "integrantes": ["RM", "Jin", "Suga", "J-Hope", "Jimin", "V", "Jungkook"],
+    "fandom": "ARMY",
+    "foto": "https://i.pinimg.com/736x/e2/52/9c/e2529c2db01d8de6b44bb3553799262c.jpg",
+    "curiosidade": "Um dos maiores grupos da história do K-pop.",
+    "instagram": "#"
+  },
+  {
+    "nome": "BLACKPINK",
+    "empresa": "YG",
+    "debut": 2016,
+    "integrantes": ["Jisoo", "Jennie", "Rosé", "Lisa"],
+    "fandom": "BLINK",
+    "foto": "https://i.pinimg.com/564x/29/3d/10/293d10c6050618b2b9428e8d0f17d9c2.jpg",
+    "curiosidade": "O grupo com maior alcance global da 3ª geração.",
+    "instagram": "#"
+  },
+  {
+    "nome": "TWICE",
+    "empresa": "JYP",
+    "debut": 2015,
+    "integrantes": ["Nayeon", "Jeongyeon", "Momo", "Sana", "Jihyo", "Mina", "Dahyun", "Chaeyoung", "Tzuyu"],
+    "fandom": "ONCE",
+    "foto": "https://i.pinimg.com/736x/6c/76/c4/6c76c46e2849c0e36ffd8454a1ac2886.jpg",
+    "curiosidade": "Conhecidas pelos refrões chiclete e coreografias marcantes.",
+    "instagram": "#"
+  },
+  {
+    "nome": "SEVENTEEN",
+    "empresa": "PLEDIS / HYBE",
+    "debut": 2015,
+    "integrantes": ["S.Coups", "Jeonghan", "Joshua", "Jun", "Hoshi", "Wonwoo", "Woozi", "DK", "Mingyu", "The8", "Seungkwan", "Vernon", "Dino"],
+    "fandom": "Carat",
+    "foto": "https://i.pinimg.com/736x/4b/82/1a/4b821a4ad9606db0e29bb727a93b76f1.jpg",
+    "curiosidade": "O grupo produz suas próprias músicas e coreografias.",
+    "instagram": "#"
+  },
+  {
+    "nome": "ATEEZ",
+    "empresa": "KQ Entertainment",
+    "debut": 2018,
+    "integrantes": ["Hongjoong", "Seonghwa", "Yunho", "Yeosang", "San", "Mingi", "Wooyoung", "Jongho"],
+    "fandom": "Atiny",
+    "foto": "https://i.pinimg.com/474x/41/5e/cc/415ecc9152cb6613bbc3dcce832bf6a2.jpg",
+    "curiosidade": "Famosos por performances poderosas.",
+    "instagram": "#"
+  },
+  {
+    "nome": "TXT",
+    "empresa": "HYBE / BigHit",
+    "debut": 2019,
+    "integrantes": ["Yeonjun", "Soobin", "Beomgyu", "Taehyun", "Hueningkai"],
+    "fandom": "MOA",
+    "foto": "https://i.pinimg.com/736x/6f/87/d8/6f87d80d820a2bc7556a65acd7f6dead.jpg",
+    "curiosidade": "Conhecidos pelo conceito juvenil e narrativas conectadas.",
+    "instagram": "#"
+  },
+  {
+    "nome": "NCT 127",
+    "empresa": "SM",
+    "debut": 2016,
+    "integrantes": ["Taeyong", "Taeil", "Johnny", "Yuta", "Doyoung", "Jaehyun", "Jungwoo", "Mark", "Haechan"],
+    "fandom": "NCTzen",
+    "foto": "https://m.media-amazon.com/images/M/MV5BMGYyMTIxNDMtNWQyYi00YjNhLTgwZDctYTE3MDE2NmM2YzA5XkEyXkFqcGc@._V1_.jpg",
+    "curiosidade": "Uma subunit do NCT, conhecida pelo estilo experimental.",
+    "instagram": "#"
+  },
+  {
+    "nome": "NCT DREAM",
+    "empresa": "SM",
+    "debut": 2016,
+    "integrantes": ["Mark", "Renjun", "Jeno", "Haechan", "Jaemin", "Chenle", "Jisung"],
+    "fandom": "NCTzen",
+    "foto": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/8/2/6/4826cc2d06bd48768e01b19047b89190.jpg",
+    "curiosidade": "Originalmente criado como unit juvenil do NCT.",
+    "instagram": "#"
+  },
+  {
+    "nome": "Red Velvet",
+    "empresa": "SM",
+    "debut": 2014,
+    "integrantes": ["Irene", "Seulgi", "Wendy", "Joy", "Yeri"],
+    "fandom": "ReVeluv",
+    "foto": "https://i.pinimg.com/736x/0e/2d/bf/0e2dbf9a0ddd62d4f4a9fbe5c5b633e1.jpg",
+    "curiosidade": "Conhecidas pelo conceito dual 'Red' e 'Velvet'.",
+    "instagram": "#"
+  },
+  {
+    "nome": "IVE",
+    "empresa": "Starship",
+    "debut": 2021,
+    "integrantes": ["Yujin", "Gaeul", "Rei", "Wonyoung", "Liz", "Leeseo"],
+    "fandom": "DIVE",
+    "foto": "https://i.pinimg.com/736x/45/3a/f0/453af0d49585d7fd9fbf2a21c9f2dd35.jpg",
+    "curiosidade": "Dominou charts sul-coreanos desde o debut.",
+    "instagram": "#"
+  },
+  {
+    "nome": "ITZY",
+    "empresa": "JYP",
+    "debut": 2019,
+    "integrantes": ["Yeji", "Lia", "Ryujin", "Chaeryeong", "Yuna"],
+    "fandom": "MIDZY",
+    "foto": "https://i.pinimg.com/736x/ec/af/77/ecaf778394eeb086f97ad83f9890b290.jpg",
+    "curiosidade": "Conhecidas pelas mensagens de autoconfiança.",
+    "instagram": "#"
+  },
+  {
+    "nome": "G(I)-DLE",
+    "empresa": "CUBE",
+    "debut": 2018,
+    "integrantes": ["Miyeon", "Minnie", "Soyeon", "Yuqi", "Shuhua"],
+    "fandom": "Neverland",
+    "foto": "https://i.pinimg.com/736x/44/17/62/4417623923d431bf71b029a4989b0caf.jpg",
+    "curiosidade": "Soyeon produz muitas músicas do grupo.",
+    "instagram": "#"
+  },
+  {
+    "nome": "TREASURE",
+    "empresa": "YG",
+    "debut": 2020,
+    "integrantes": ["Jihoon", "Yoshi", "Junkyu", "Mashiho", "Jaehyuk", "Asahi", "Yedam", "Doyoung", "Haruto", "Jeongwoo", "Junghwan"],
+    "fandom": "Treasure Maker",
+    "foto": "https://i.pinimg.com/736x/13/16/b1/1316b1ce45d6aeb5df2d8e6d4c03d43e.jpg",
+    "curiosidade": "Formado no reality YG Treasure Box.",
+    "instagram": "#"
+  },
+  {
+    "nome": "Enhypen",
+    "empresa": "Belift Lab / HYBE",
+    "debut": 2020,
+    "integrantes": ["Heeseung", "Jay", "Jake", "Sunghoon", "Sunoo", "Jungwon", "Ni-ki"],
+    "fandom": "Engene",
+    "foto": "https://i.pinimg.com/736x/30/45/ce/3045ce0a4ec5d483f7fbde2ae20aea5a.jpg",
+    "curiosidade": "Criados pelo reality “I-LAND”.",
+    "instagram": "#"
+  },
+  {
+    "nome": "EXO",
+    "empresa": "SM",
+    "debut": 2012,
+    "integrantes": ["Xiumin", "Suho", "Lay", "Baekhyun", "Chen", "Chanyeol", "D.O.", "Kai", "Sehun"],
+    "fandom": "EXO-L",
+    "foto": "https://i.pinimg.com/736x/52/bc/30/52bc30bfa38f4918b1cc62e613ba097d.jpg",
+    "curiosidade": "Um dos maiores grupos masculinos da 3ª geração.",
+    "instagram": "#"
+  },
+  {
+    "nome": "BIGBANG",
+    "empresa": "YG",
+    "debut": 2006,
+    "integrantes": ["G-Dragon", "T.O.P", "Taeyang", "Daesung"],
+    "fandom": "VIP",
+    "foto": "https://i.pinimg.com/736x/03/9e/aa/039eaa4f2e725f0e903c0245ad8a8a73.jpg",
+    "curiosidade": "Pioneiros da 2ª geração e do estilo hip-hop no K-pop.",
+    "instagram": "#"
+  },
+  {
+    "nome": "SHINee",
+    "empresa": "SM",
+    "debut": 2008,
+    "integrantes": ["Onew", "Key", "Minho", "Taemin"],
+    "fandom": "Shawol",
+    "foto": "https://i.pinimg.com/736x/9f/79/25/9f7925fd411fcc911c066e6b5c2703ad.jpg",
+    "curiosidade": "Ícones vocais do K-pop.",
+    "instagram": "#"
+  },
+  {
+    "nome": "Super Junior",
+    "empresa": "SM",
+    "debut": 2005,
+    "integrantes": ["Leeteuk", "Heechul", "Yesung", "Shindong", "Eunhyuk", "Donghae", "Siwon", "Ryeowook", "Kyuhyun"],
+    "fandom": "ELF",
+    "foto": "https://i.pinimg.com/736x/f3/06/c0/f306c0ab1bf03d3840ac72abef35ed91.jpg",
+    "curiosidade": "Um dos grupos mais longevos do K-pop.",
+    "instagram": "#"
+  },
+  {
+    "nome": "Mamamoo",
+    "empresa": "RBW",
+    "debut": 2014,
+    "integrantes": ["Solar", "Moonbyul", "Wheein", "Hwasa"],
+    "fandom": "Moomoo",
+    "foto": "https://i.pinimg.com/736x/76/2b/9d/762b9dc5ef6cab3c4ff7d4e8cd72cb49.jpg",
+    "curiosidade": "Famosas por vocais poderosos.",
+    "instagram": "#"
+  },
+  {
+    "nome": "STAYC",
+    "empresa": "High Up Entertainment",
+    "debut": 2020,
+    "integrantes": ["Sumin", "Sieun", "Isa", "Seeun", "Yoon", "J"],
+    "fandom": "SWITH",
+    "foto": "https://i.pinimg.com/736x/b5/cc/cb/b5cccbbf015a3b5ee82f1e6ffe9fce0c.jpg",
+    "curiosidade": "Conhecidas pelo estilo 'teen fresh'.",
+    "instagram": "#"
+  },
+  {
+    "nome": "Billlie",
+    "empresa": "Mystic Story",
+    "debut": 2021,
+    "integrantes": ["Moon Sua", "Suhyeon", "Haram", "Tsuki", "Sheon", "Haruna"],
+    "fandom": "Belllie’ve",
+    "foto": "https://i.pinimg.com/736x/51/d4/96/51d496a7e7e35347c89c0880b7877b11.jpg",
+    "curiosidade": "Conhecidas pelos conceitos surreais.",
+    "instagram": "#"
+  },
+  {
+    "nome": "LOONA",
+    "empresa": "Blockberry Creative",
+    "debut": 2018,
+    "integrantes": ["Heejin", "Hyunjin", "Haseul", "Yeojin", "Vivi", "Kim Lip", "Jinsoul", "Choerry", "Yves", "Chuu", "Go Won", "Olivia Hye"],
+    "fandom": "Orbit",
+    "foto": "https://i.pinimg.com/736x/30/94/45/309445d35e1b66b3bb212fa658709041.jpg",
+    "curiosidade": "Famosas pelo conceito de universo expandido.",
+    "instagram": "#"
+  },
+  {
+    "nome": "Everglow",
+    "empresa": "Yuehua",
+    "debut": 2019,
+    "integrantes": ["E:U", "Sihyeon", "Mia", "Onda", "Aisha", "Yiren"],
+    "fandom": "Forever",
+    "foto": "https://i.pinimg.com/736x/fd/62/b6/fd62b6edb433a7ac0c89465a56b8c05f.jpg",
+    "curiosidade": "Destacam-se por conceitos girl crush fortes.",
+    "instagram": "#"
+  }
+]
